@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ### Employee Management
 
 Employee Leave Tracking System
@@ -31,3 +32,6 @@ Pre-commit is configured to use the following tools for checking and formatting 
 ### License
 
 mit
+=======
+# employee-leave-frappe
+>>>>>>> origin/main
